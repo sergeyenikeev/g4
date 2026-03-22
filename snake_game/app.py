@@ -57,7 +57,7 @@ class SnakeApp:
             bg="white",
             highlightthickness=0,
         )
-        self.canvas.pack(padx=12, pady=(0, 12))
+        self.canvas.pack(padx=12, pady=12)
 
         self.status_label = tk.Label(
             self.root,
@@ -65,7 +65,7 @@ class SnakeApp:
             bg=BG_COLOR,
             fg=TEXT_COLOR,
             padx=12,
-            pady=(0, 12),
+            pady=12,
         )
         self.status_label.pack()
 
@@ -168,4 +168,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
