@@ -1,0 +1,2 @@
+"""Minimal Snake game package."""
+
